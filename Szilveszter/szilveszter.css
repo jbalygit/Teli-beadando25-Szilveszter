@@ -1,0 +1,139 @@
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: #0d0d2b;
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url(new-year-fireworks-sky-display-over-dark-33270499.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.96);
+    padding: 45px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+    margin-top: 30px; 
+    margin-bottom: 50px;
+}
+
+h1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(355224.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 130px 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    color: #ffffff !important;
+    text-shadow: 4px 4px 15px rgba(0, 0, 0, 1), 0 0 20px rgba(0, 0, 0, 0.8);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    font-size: 5rem;
+    border: 4px solid rgba(255, 255, 255, 0.8);
+}
+
+h1 + img {
+    display: none;
+}
+
+h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 15px; }
+h3 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
+h4 { font-size: 1.6rem; font-weight: 700; }
+
+p, li {
+    font-size: 1.15rem;
+    color: #2c3e50;
+}
+
+.navbar { 
+    background-color: #161633 !important; 
+    border-bottom: 2px solid #ffd700; 
+}
+
+.nav-link { 
+    transition: 0.3s; 
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-item:nth-child(1) .nav-link { color: #b8860b !important; }
+.navbar-nav .nav-item:nth-child(2) .nav-link { color: #1b5e20 !important; }
+.navbar-nav .nav-item:nth-child(3) .nav-link { color: #6c3483 !important; }
+.navbar-nav .nav-item:nth-child(4) .nav-link { color: #c0392b !important; }
+.navbar-nav .nav-item:nth-child(5) .nav-link { color: #2980b9 !important; }
+
+.nav-link:hover { 
+    filter: brightness(1.5);
+    text-decoration: underline;
+}
+
+.section {
+    scroll-margin-top: 80px; 
+    padding: 35px; 
+    border-radius: 12px;
+    transition: all 0.6s ease; 
+    margin-bottom: 40px; 
+    border-left: 6px solid transparent;
+}
+
+.section:target { transform: scale(1.01); }
+
+.datum-kiemeles { background-color: rgba(255, 243, 205, 0.5); border-left-color: #ffc107; }
+.gold-text { color: #b8860b; font-weight: 800; }
+
+.etel-kiemeles { background-color: rgba(232, 245, 233, 0.6); border-left-color: #28a745; }
+.gastronomy-text { color: #1b5e20; font-weight: 800; }
+
+#etelek ul {
+    list-style: none;
+    padding: 0;
+}
+
+#etelek img {
+    display: block;
+    margin: 20px auto;
+    max-width: 550px;
+    width: 100%;
+}
+
+#babonak img { display: block; margin: 30px auto; max-width: 750px; width: 100%; }
+#tevekenysegek img { display: block; margin: 30px 0; max-width: 850px; width: 100%; }
+
+.babonak-kiemeles { 
+    background-color: rgba(232, 218, 239, 0.5); 
+    border-left-color: #8e44ad; 
+    text-align: center;
+}
+
+.magic-text { color: #6c3483; font-weight: 800; font-style: italic; }
+.magic-list { list-style-position: inside; padding: 0; }
+.activity-kiemeles { background-color: rgba(253, 235, 230, 0.6); border-left-color: #e74c3c; }
+.activity-text { color: #c0392b; font-weight: 800; }
+.buli-kiemeles { background-color: rgba(226, 242, 255, 0.6); border-left-color: #3498db; }
+.party-text { color: #2980b9; font-weight: 900; }
+
+#bulik h3 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(people-celebrating-fireworks-balloons-gifts-confetti-joyful-holiday-party-atmosphere-group-friends-dancing-perfect-405656428.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 1);
+    margin-bottom: 25px;
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+#bulik img {
+    display: none;
+}
